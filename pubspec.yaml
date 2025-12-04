@@ -1,0 +1,19 @@
+name: conspirify
+description: A quirky, viral-ready DIY conspiracy generator app, with neon theme.
+version: 1.0.0
+
+environment:
+  sdk: '^3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.0.0
+  riverpod: ^2.0.0
+  shared_preferences: ^2.0.13
+  google_mobile_ads: ^2.3.0
+  screenshot: ^2.1.0
+  http: ^1.1.0
+  animated_text_kit: ^4.2.2
+  flutter_neumorphic: ^3.2.0 # for glow/neon effects
+  cupertino_icons: ^1.0.2
